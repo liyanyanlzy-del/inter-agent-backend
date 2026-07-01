@@ -1,0 +1,5 @@
+target/
+*.mv.db
+*.trace.db
+.mvn/wrapper/maven-wrapper.jar
+src/main/resources/application-local.properties
